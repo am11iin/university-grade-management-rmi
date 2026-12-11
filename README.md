@@ -2,6 +2,11 @@
 
 Application Java RMI de gestion des notes pour le Master 2 Informatique Visuelle. Les étudiants consultent leur relevé en ligne ou en ligne de commande, les professeurs saisissent et corrigent les notes de leur matière, et la scolarité supervise l'ensemble des dossiers sur un serveur central.
 
+## Démonstrations vidéo
+
+- [Démonstration 1](https://youtu.be/hcntyV3tSkA)
+- [Démonstration 2](https://www.youtube.com/watch?v=FLPFrWsW6T8)
+
 ## Lancer le projet
 
 Sous Windows, ouvrir un terminal dans le dossier contenant `lancer.cmd` avec **JDK 21** (`java` et `javac` dans le `PATH`). Aucune dépendance externe n'est requise.
