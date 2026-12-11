@@ -91,7 +91,10 @@ public final class PortailWeb {
             // Un navigateur moderne indique l'origine d'une soumission de formulaire.
             String origine = http.getRequestHeaders().getFirst("Origin");
             String hote = http.getRequestHeaders().getFirst("Host");
-            if (hote == null || !("http://" + hote).equalsIgnoreCase(origine)) {
+            boolean origineValide = hote != null
+                    && (("http://" + hote).equalsIgnoreCase(origine)
+                        || ("https://" + hote).equalsIgnoreCase(origine));
+            if (!origineValide) {
                 html(http, 403, Pages.erreur("Le formulaire doit être envoyé depuis ce portail."));
                 return;
             }
